@@ -14,9 +14,3 @@
         name: "*"
         state: latest
       when: ansible_os_family == "RedHat" and ansible_pkg_mgr == "dnf"
-
-    - name: Upgrade all packages (RHEL/CentOS 7 and older using YUM)
-      yum:
-        name: "*"
-        state: latest
-      when: ansible_os_family == "RedHat" and ansible_pkg_mgr == "yum"
